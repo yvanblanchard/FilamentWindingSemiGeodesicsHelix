@@ -1,10 +1,12 @@
 [project]
-name = "winding_cone_semigeo_analytical"
+name = "winding-cone-semigeo-analytical"
 version = "0.1.0"
 description = "Semi-geodesic and geodesic path building on truncated cones using analytical formulas. Based on Y. Özgen, 'Fiber Winding on Cones and Other Surfaces of Revolution'."
 authors = ["Your Name <your.email@example.com>"]
+requires-python = ">=3.8"
 
-[project.dependencies]
-numpy = "*"
-matplotlib = "*"
-pyvista = "*"
+dependencies = [
+    "numpy>=2.0.2",
+    "matplotlib>=3.9.4",
+    "pyvista>=0.44.2",
+]
